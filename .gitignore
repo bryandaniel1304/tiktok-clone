@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.env.local
+
+# Expo / web build artifacts
+app/.expo/
+app/dist/
+app/dist-ios/
+app/dist-android/
+app/web-build/
+app/tsconfig.tsbuildinfo
+app/expo-env.d.ts

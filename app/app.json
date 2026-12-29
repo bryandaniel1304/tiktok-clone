@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "TikTok Clone — Demo",
+    "slug": "tiktok-clone-demo",
+    "scheme": "tiktokclone",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#050507",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#050507"
+    },
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.demo.tiktokclone",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "TikTok Clone membutuhkan akses galeri untuk memilih video yang akan diunggah.",
+        "NSCameraUsageDescription": "TikTok Clone membutuhkan kamera untuk merekam video."
+      }
+    },
+    "android": {
+      "package": "com.demo.tiktokclone",
+      "adaptiveIcon": {
+        "backgroundColor": "#050507",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-video",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "TikTok Clone membutuhkan akses galeri untuk memilih video yang akan diunggah.",
+          "cameraPermission": "TikTok Clone membutuhkan kamera untuk merekam video."
+        }
+      ]
+    ]
+  }
+}

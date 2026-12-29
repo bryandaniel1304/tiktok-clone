@@ -1,0 +1,303 @@
+{
+  "app": "TikTok Clone — Demo",
+  "appUrl": "http://localhost:8090",
+  "runAt": "2026-12-29T06:43:25.726Z",
+  "total": 73,
+  "passed": 73,
+  "failed": 0,
+  "results": [
+    {
+      "name": "page loads at 390×844 without horizontal overflow",
+      "ok": true
+    },
+    {
+      "name": "first video (v1) is playing muted at 540×960",
+      "ok": true
+    },
+    {
+      "name": "feed shows creator, caption, hashtags, sound and location",
+      "ok": true
+    },
+    {
+      "name": "feed shows formatted action counts",
+      "ok": true
+    },
+    {
+      "name": "five-slot dock is visible with unread badge",
+      "ok": true
+    },
+    {
+      "name": "second video is mounted but paused until active",
+      "ok": true
+    },
+    {
+      "name": "unmute button turns sound on and flips its label",
+      "ok": true
+    },
+    {
+      "name": "mute button turns sound off again",
+      "ok": true
+    },
+    {
+      "name": "single tap pauses playback",
+      "ok": true
+    },
+    {
+      "name": "second single tap resumes playback",
+      "ok": true
+    },
+    {
+      "name": "double tap likes the video (label flips to Batalkan suka)",
+      "ok": true
+    },
+    {
+      "name": "like button toggles off and on again",
+      "ok": true
+    },
+    {
+      "name": "creator with initial follow shows Berhenti mengikuti",
+      "ok": true
+    },
+    {
+      "name": "follow toggle unfollows with toast",
+      "ok": true
+    },
+    {
+      "name": "follow toggle follows again",
+      "ok": true
+    },
+    {
+      "name": "ArrowDown moves to v2 and plays it",
+      "ok": true
+    },
+    {
+      "name": "previous video stops when it leaves the viewport",
+      "ok": true
+    },
+    {
+      "name": "unfollowing v2 creator from the rail works",
+      "ok": true
+    },
+    {
+      "name": "Mengikuti tab filters to followed creators only",
+      "ok": true
+    },
+    {
+      "name": "Untuk Anda restores the full feed",
+      "ok": true
+    },
+    {
+      "name": "comments sheet lists the 3 seeded comments",
+      "ok": true
+    },
+    {
+      "name": "comment can be liked from the sheet",
+      "ok": true
+    },
+    {
+      "name": "new comment appears and count becomes 4",
+      "ok": true
+    },
+    {
+      "name": "feed comment counter updates to 4",
+      "ok": true
+    },
+    {
+      "name": "bookmark saves the video with a toast",
+      "ok": true
+    },
+    {
+      "name": "share sheet offers copy link and friends",
+      "ok": true
+    },
+    {
+      "name": "copy link puts the video URL on the clipboard",
+      "ok": true
+    },
+    {
+      "name": "sending video to a friend confirms via toast",
+      "ok": true
+    },
+    {
+      "name": "shared video card appears in the chat thread",
+      "ok": true
+    },
+    {
+      "name": "tapping the shared video opens the player stack on v1",
+      "ok": true
+    },
+    {
+      "name": "own profile shows identity and stats",
+      "ok": true
+    },
+    {
+      "name": "own profile exposes Video, Disukai and Tersimpan tabs",
+      "ok": true
+    },
+    {
+      "name": "own Video grid lists 3 seeded videos",
+      "ok": true
+    },
+    {
+      "name": "Disukai tab reflects the liked video (v1)",
+      "ok": true
+    },
+    {
+      "name": "Tersimpan tab reflects the saved video (v1)",
+      "ok": true
+    },
+    {
+      "name": "profile tile opens the player stack on that video",
+      "ok": true
+    },
+    {
+      "name": "own video grid opens player stack on v19 and ArrowDown moves to v21",
+      "ok": true
+    },
+    {
+      "name": "following list opens with followed creators",
+      "ok": true
+    },
+    {
+      "name": "edit profile form opens prefilled",
+      "ok": true
+    },
+    {
+      "name": "profile edit updates name and bio on the profile",
+      "ok": true
+    },
+    {
+      "name": "discover shows trending searches, creators and 26 trending videos",
+      "ok": true
+    },
+    {
+      "name": "trending term fills the search field and returns results",
+      "ok": true
+    },
+    {
+      "name": "search 'kopi' returns creators, hashtags and videos",
+      "ok": true
+    },
+    {
+      "name": "category filter narrows the grid to 4 culinary videos",
+      "ok": true
+    },
+    {
+      "name": "search result opens Alesha's profile with follow + message actions",
+      "ok": true
+    },
+    {
+      "name": "unfollow from profile toggles to Ikuti with toast",
+      "ok": true
+    },
+    {
+      "name": "follow again restores Mengikuti",
+      "ok": true
+    },
+    {
+      "name": "'Pesan' on a profile opens the chat with seeded history",
+      "ok": true
+    },
+    {
+      "name": "empty search state explains there are no results",
+      "ok": true
+    },
+    {
+      "name": "create screen opens with header, preview and Posting actions",
+      "ok": true
+    },
+    {
+      "name": "posting actions start disabled until a video is chosen",
+      "ok": true
+    },
+    {
+      "name": "posting action enables once a clip is selected",
+      "ok": true
+    },
+    {
+      "name": "publishing returns Home with the new video playing first",
+      "ok": true
+    },
+    {
+      "name": "feed card for the published video exists with a v-user id",
+      "ok": true
+    },
+    {
+      "name": "published video card shows own handle, caption, hashtags and inherited sound",
+      "ok": true
+    },
+    {
+      "name": "own profile grid now has 4 tiles including the new video",
+      "ok": true
+    },
+    {
+      "name": "deleting the video removes the tile and confirms via toast",
+      "ok": true
+    },
+    {
+      "name": "picking a local MP4 previews it as an uploaded gallery video",
+      "ok": true
+    },
+    {
+      "name": "uploaded MP4 publishes and plays from a blob URL",
+      "ok": true
+    },
+    {
+      "name": "uploaded video falls back to 'Suara asli' label",
+      "ok": true
+    },
+    {
+      "name": "inbox starts with 9 unread (6 notifications + 3 messages)",
+      "ok": true
+    },
+    {
+      "name": "activity list shows likes, comments, follows and mentions",
+      "ok": true
+    },
+    {
+      "name": "notifications auto-mark as read (~1.1s) and the dock badge drops to 3",
+      "ok": true
+    },
+    {
+      "name": "follow-back button in activity toggles to Mengikuti",
+      "ok": true
+    },
+    {
+      "name": "tapping a like notification opens the player on video v21",
+      "ok": true
+    },
+    {
+      "name": "Pesan tab lists 5 seeded conversations",
+      "ok": true
+    },
+    {
+      "name": "chat shows seeded messages and shared video",
+      "ok": true
+    },
+    {
+      "name": "sent message appears immediately",
+      "ok": true
+    },
+    {
+      "name": "typing indicator appears while the demo reply is prepared",
+      "ok": true
+    },
+    {
+      "name": "auto-reply arrives and typing indicator clears",
+      "ok": true
+    },
+    {
+      "name": "unread count drops after reading the thread",
+      "ok": true
+    },
+    {
+      "name": "reload restores the pristine dataset (unread back to 9, profile name reset)",
+      "ok": true
+    },
+    {
+      "name": "no browser console errors or page errors during the run",
+      "ok": true
+    }
+  ],
+  "consoleIssues": []
+}
